@@ -8,8 +8,8 @@ SAM
 BAM
 CRAM
 VCF
-GFF
-VCF
+GFF   
+VCF  
 AB1 – In DNA sequencing, chromatogram files used by instruments from Applied Biosystems
 ACE – A sequence assembly format
 BAM – Binary compressed SAM format
