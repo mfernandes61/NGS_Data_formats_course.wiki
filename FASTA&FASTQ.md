@@ -1,5 +1,6 @@
 These are ordinary text-files (editable for example with the Linux nano editor).
-They contain either nucleic acid or amino acid sequence data.   
+They contain either nucleic acid or amino acid sequence data.    
+***    
 **FASTA**    
 Example FASTA from NCBO (Accession number SRR4293100)   
     >SRR4293100.1.1 1 length=151    
@@ -23,7 +24,6 @@ Reads from the fastq file have the following format:
 Each read is composed of 4 lines. The first and third are title information relating sequencer-specific data, and generally can be disregarded._
 
 
-*** 
 ***
 
 
