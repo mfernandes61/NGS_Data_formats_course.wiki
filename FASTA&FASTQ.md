@@ -12,4 +12,12 @@ ATCTGTGGGTGCCTAACTTTGGCGTGCAGGAGTTTATGGGCTACTCCGAACAGATGCTGGAGGTTTTCCCGCATAACTGG
 ACAATGCCCGCAACTGATCACCGGATCGACCGCCACCCGTTCTCCTATCCTCGCACTATTAATATCGTCGCCTACGGCGTCAATGAAGCCGAAAAATTCGTGGCCAATCACGCGGGGATATTTTGCGAAAGGATTATGTCCCCGATAAATA
   
 FASTQ is very similar except that each record consists of 4 lines (one of which reflects the quality of the sequence)      
-Example FASTQ from NCBO (Accession number SRR4293100)   
+Reads from the fastq file have the following format:
+
+@HWUSI-EAS300R_0005_FC62TL2AAXX:8:30:18447:12115#0/1
+CGTAGCTGTGTGTACAAGGCCCGGGAACGTATTCACCGTG
++HWUSI-EAS300R_0005_FC62TL2AAXX:8:30:18447:12115#0/1
+acdd^aa_Z^d^ddc`^_Q_aaa`_ddc\dfdffff\fff
+Each read is composed of 4 lines. The first and third are title information relating sequencer-specific data, and generally can be disregarded.
+
+The second line is the nucleotide read, including ligated barcodes if used. The fourth line is sequencing quality encoded as letters. This quality-encoding is specific to the sequencer version and type.
