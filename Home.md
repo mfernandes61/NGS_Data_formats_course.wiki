@@ -19,4 +19,8 @@ GFF – The General feature format is used for describing genes and other featur
 NWK – The Newick tree format is a way of representing graph-theoretical trees with edge lengths using parentheses and commas. It is useful to hold phylogenetic trees.
 PDB – structures of biomolecules deposited in Protein Data Bank. Also used for exchanging protein/nucleic acid structures.   
 SBML – The Systems Biology Markup Language is used to store biochemical network computational models (Keep?)    
-VCF – Variant Call Format, a standard created by the 1000 Genomes Project that lists and annotates the entire collection of human variants (with the exception of approximately 1.6 million variants).
+VCF – Variant Call Format, a standard created by the 1000 Genomes Project that lists and annotates the entire collection of human variants (with the exception of approximately 1.6 million variants).   
+
+***
+
+https://www.genomatix.de/online_help/help/sequence_formats.html
