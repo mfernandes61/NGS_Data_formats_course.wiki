@@ -2,7 +2,7 @@
 
 Here we hope to cover the most common types of NGS data file and their usage (and in some cases how to convert between them).
 
-**Sequences**   
+**Sequences** http://www.animalgenome.org/bioinfo/resources/manuals/seqformats   
 EMBL – A flatfile format used to represent database records for nucleotide and peptide sequences from EMBL databases  
 GenBank – A flatfile format used to represent database records for nucleotide and peptide sequences from the GenBank and RefSeq databases https://www.ncbi.nlm.nih.gov/genbank/samplerecord/    
 Swiss-Prot – A flatfile format used to represent database records for protein sequences from the Swiss-Prot database http://athina.biol.uoa.gr/FT/format_SwissProt.html     
