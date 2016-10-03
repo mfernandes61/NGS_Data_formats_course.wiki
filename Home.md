@@ -9,7 +9,7 @@ Swiss-Prot – A flatfile format used to represent database records for protein 
 FASTA – The FASTA file format, for sequence data. Sometimes known as FNA/FAA (Fasta Nucleic Acid or Fasta Amino Acid).  
 FASTQ – The FASTQ file format, for sequence data with quality.   
 
-**Alignments**    
+**Alignments**   https://en.wikipedia.org/wiki/Sequence_alignment    
 SAM – Sequence Alignment/Map format, in which the results of the 1000 Genomes Project will be released.   
 BAM – Binary compressed SAM format   
 
