@@ -12,6 +12,7 @@ ATCTGTGGGTGCCTAACTTTGGCGTGCAGGAGTTTATGGGCTACTCCGAACAGATGCTGGAGGTTTTCCCGCATAACTGG
     >SRR4293100.2.2 2 length=151   
 ACAATGCCCGCAACTGATCACCGGATCGACCGCCACCCGTTCTCCTATCCTCGCACTATTAATATCGTCGCCTACGGCGTCAATGAAGCCGAAAAATTCGTGGCCAATCACGCGGGGATATTTTGCGAAAGGATTATGTCCCCGATAAATA    
 
+The first line is a comment line and usually contains a sequence identifier and other useful information e.g. in this example the length in bases. Following the comment line is sequence data either the alphabetic code representing amino acids (for protein data) or bases (for genomic data). This is a simple flat-file format and contains no sequence quality information.       
 More about this format [here.](https://en.wikipedia.org/wiki/FASTA_format)   
   
 **FASTQ** is very similar except that each record consists of 4 lines (one of which reflects the quality of the sequence)      
